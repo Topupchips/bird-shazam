@@ -1,0 +1,9 @@
+birdnetlib>=0.17
+tflite-runtime>=2.14 ; platform_machine == 'aarch64' or platform_machine == 'armv7l'
+tensorflow>=2.15 ; platform_machine != 'aarch64' and platform_machine != 'armv7l'
+librosa>=0.10
+sounddevice>=0.4
+soundfile>=0.12
+numpy>=1.24
+requests>=2.31
+python-dotenv>=1.0
